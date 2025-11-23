@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Debug da Alma</title>
+  </head>
+  <body>
+    <header>
+      <button class="hamburger-btn" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Sobre Mim</a></li>
+        </ul>
+      </nav>
+      <div class="header-center">
+        <h1 class="header-title">Tarot e Tecnologia com Aidê Passos</h1>
+      </div>
+    </header>
+
+    <main>
+      <section id="pesquisar">
+        <div>
+          <input
+            id="campo-busca"
+            type="text"
+            placeholder="O que você quer buscar?"
+          />
+        </div>
+      </section>
+
+      <section id="introducao">
+        <h2 class="header-subtitle">O Tarot ⏾⋆.˚</h2>
+        <p>
+          O Tarot, na sua forma original, surgiu como um jogo de cartas chamado
+          Tarocchi no Norte da Itália durante o século XV. Inicialmente, era uma
+          diversão popular entre a nobreza e as classes abastardas, sem qualquer
+          conotação mística ou divinatória. Esses baralhos, como o famoso
+          Visconti-Sforza, consistiam em quatro naipes tradicionais e um
+          conjunto de 22 cartas trunfos (os futuros Arcanos Maiores).
+          <br /><br />
+          A transição para o uso esotérico e divinatório ocorreu apenas no
+          século XVIII na França, quando ocultistas como Antoine Court de
+          Gébelin popularizaram a crença de que o Tarot teria raízes místicas no
+          Egito Antigo. O Tarot de Marselha tornou-se o principal modelo
+          divinatório da época. O Tarot consolidou-se como ferramenta central do
+          ocultismo no final do século XIX, culminando em 1909 com a criação do
+          Tarot Rider-Waite-Smith. Este baralho, ilustrado por Pamela Colman
+          Smith, revolucionou a leitura ao incorporar cenas simbólicas em todos
+          os 78 arcanos, tornando-se o baralho mais popular do mundo e
+          transformando o Tarot na ferramenta moderna de autoconhecimento e
+          reflexão que é hoje.
+        </p>
+        <a
+          href="https://pt.wikipedia.org/wiki/Tar%C3%B4"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Leia mais</a
+        >
+      </section>
+
+      <section id="baralhos" class="card-container">
+        <!-- Os cards de baralhos serão renderizados aqui pelo script.js -->
+      </section>
+    </main>
+
+    <footer class="footer">
+      <ul class="footer-links">
+        <li>
+          <p>
+            &copy; 2025 | Sobre Nós: Uma estudante de tecnologia e amante do
+            Tarot.
+          </p>
+        </li>
+      </ul>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

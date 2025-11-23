@@ -1,0 +1,435 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap'); /* Importa a fonte Quicksand do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Quintessential&display=swap');
+
+* {
+    box-sizing: border-box; /* Garante que padding e border não aumentem o tamanho total do elemento */
+}
+
+:root {
+    --primary-color: #d0f88a; /* Cor primária (azul claro) */
+    --secondary-color: #e8eaed; /* Cor secundária (cinza claro) */
+    --tertiary-color: #9aa0a6; /* Cor terciária (cinza médio) */
+    --bg-color: #202124; /* Cor de fundo (cinza escuro) */
+}
+
+body {
+    margin: 0; /* Remove a margem padrão do body */
+    background: var(--bg-color); /* Define a cor de fundo usando uma variável */
+    color: var(--secondary-color); /* Define a cor do texto padrão usando uma variável */
+    font-family: "Quicksand", sans-serif; /* Define a família da fonte */
+}
+
+header {
+    padding: 2rem 1rem; /* Espaçamento interno (2rem em cima/baixo, 1rem nos lados) */
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: center; /* Centraliza o conteúdo principal */
+    position: sticky; /* Mantém o cabeçalho fixo no topo ao rolar a página */
+    top: 0; /* Posição do topo quando sticky */
+    background: rgba(32, 33, 36, 0.9); /* Cor de fundo com leve transparência */
+    backdrop-filter: blur(5px); /* Efeito de desfoque para o fundo */
+    z-index: 10; /* Define a ordem de empilhamento para ficar sobre outros elementos */
+    border-bottom: 1px solid #3c4043; /* Adiciona uma borda inferior */
+    gap: 1rem; /* Espaçamento entre os elementos flex */
+}
+
+/* Estilos do Botão Hambúrguer */
+.hamburger-btn {
+    position: absolute; /* Posição absoluta em relação ao header */
+    left: 1.5rem; /* Distância da esquerda */
+    top: 50%; /* Alinha verticalmente ao centro */
+    transform: translateY(-50%); /* Ajuste fino do alinhamento vertical */
+    display: flex;
+    flex-direction: column; /* Organiza os spans em coluna */
+    justify-content: space-around; /* Distribui os spans com espaço entre eles */
+    width: 2rem; /* Largura do botão */
+    height: 2rem; /* Altura do botão */
+    background: transparent; /* Fundo transparente */
+    border: none; /* Remove a borda padrão */
+    cursor: pointer; /* Muda o cursor para uma mão ao passar por cima */
+    padding: 0; /* Remove o padding padrão */
+    z-index: 20; /* Garante que fique acima do menu */
+}
+
+.hamburger-btn span {
+    width: 2rem; /* Largura das linhas do hambúrguer */
+    height: 0.25rem; /* Altura das linhas do hambúrguer */
+    background: var(--secondary-color); /* Cor das linhas usando uma variável */
+    border-radius: 10px; /* Arredonda as bordas das linhas */
+    transition: all 0.3s linear; /* Adiciona uma transição suave */
+    position: relative; /* Define a posição relativa para transformações */
+    transform-origin: 1px; /* Define o ponto de origem para transformações */
+}
+
+/* Animação do botão para "X" */
+.hamburger-btn.active span:nth-child(1) {
+    transform: rotate(45deg); /* Rotaciona a linha superior */
+}
+.hamburger-btn.active span:nth-child(2) {
+    opacity: 0; /* Torna a linha do meio invisível */
+    transform: translateX(20px); /* Move a linha do meio para fora da vista */
+}
+.hamburger-btn.active span:nth-child(3) {
+    transform: rotate(-45deg); /* Rotaciona a linha inferior */
+}
+
+/* Estilos do Menu de Navegação */
+.nav-menu {
+    display: flex; /* Habilita o layout flexbox */
+    flex-direction: column; /* Organiza os itens em coluna */
+    align-items: flex-start; /* Alinha os itens à esquerda */
+    justify-content: flex-start; /* Alinha os itens ao topo */
+    width: 15%; /* Largura total */
+    background: var(--bg-color); /* Cor de fundo usando uma variável */
+    height: 100vh; /* Altura total da viewport */
+    text-align: left; /* Alinha o texto à esquerda */
+    padding: 2rem; /* Espaçamento interno */
+    position: fixed; /* Posição fixa na tela */
+    top: 0; /* Alinha no topo */
+    left: 0; /* Alinha à esquerda */
+    transition: transform 0.3s ease-in-out; /* Transição suave para transformações */
+    transform: translateX(-100%); /* Esconde o menu fora da tela */
+    z-index: 15; /* Garante que fique acima do conteúdo, mas abaixo do botão */
+}
+
+.nav-menu.open {
+    transform: translateX(0); /* Mostra o menu */
+}
+
+.nav-menu ul {
+    margin-top: 6rem; /* Espaçamento entre os itens da lista */
+    list-style: none; /* Remove os marcadores da lista */
+}
+
+.nav-menu ul li {   
+    padding: 0.5rem; /* Espaçamento entre os itens da lista */
+}
+
+.nav-menu a {
+    padding: auto;
+    font-size: 1.5rem; /* Tamanho da fonte */
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 0.5rem;
+    color: var(--secondary-color);
+    text-decoration: none;
+    transition: color 0.3s linear;
+}
+
+.nav-menu a:hover {
+    color: var(--primary-color);
+}
+
+.header-title {
+    font-size: 2.5rem; /* Tamanho da fonte */
+    margin: 0; /* Remove a margem padrão */
+    font-weight: 500; /* Peso da fonte (médio) */
+    font-family: "Quintessential", serif; /* Define a família da fonte */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+}
+
+.header-subtitle {
+    font-size: 1.5rem; /* Tamanho da fonte */
+    margin: 0; /* Remove a margem padrão */
+    font-weight: 500; /* Peso da fonte (médio) */
+    font-family: "Quintessential", serif; /* Define a família da fonte */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+}
+
+div input {
+    padding: 0.375rem 0.75rem; /* Espaçamento interno */
+    border-radius: 1rem; /* Arredonda as bordas */
+    border: 1px solid var(--tertiary-color); /* Define a borda */
+    background: var(--bg-color); /* Cor de fundo */
+    font-family: inherit; /* Herda a família da fonte do elemento pai */
+    font-size: 1.5rem; /* Tamanho da fonte */
+    transition: all 0.2s ease; /* Adiciona uma transição suave para todas as propriedades */
+    width: 30rem; /* Largura do input */
+    color: var(--secondary-color); /* Cor do texto digitado */
+    margin-right: .5rem; /* Margem à direita */
+}
+
+div input::placeholder {
+    font-size: 1.2rem; /* Tamanho da fonte do placeholder */
+    font-weight: 300; /* Peso da fonte do placeholder */
+    color: var(--tertiary-color); /* Cor do texto do placeholder */
+}
+
+div input:focus {
+    outline: none; /* Remove a borda de foco padrão */
+    border-color: var(--bg-color); /* Muda a cor da borda ao focar */
+    box-shadow: 0 0 0 0.1rem var(--tertiary-color); /* Adiciona uma sombra de caixa para indicar foco */
+}
+
+#botao-busca {
+    padding: 1rem 2rem; /* Espaçamento interno */
+    border-radius: 1rem; /* Arredonda as bordas */
+    border: none; /* Remove a borda padrão */
+    cursor: pointer; /* Muda o cursor para uma mão ao passar por cima */
+    font-family: inherit; /* Herda a família da fonte */
+    font-weight: 500; /* Peso da fonte */
+    font-size: 1rem; /* Tamanho da fonte */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+    transition: background-color 0.2s ease, color 0.2s ease; /* Transição suave para cor de fundo e cor do texto */
+    background-color: var(--bg-color); /* Cor de fundo */
+    color: var(--secondary-color); /* Cor do texto */
+    border: 1px solid var(--bg-color); /* Adiciona uma borda */
+}
+
+#botao-busca:hover {
+    background-color: var(--primary-color); /* Muda a cor de fundo ao passar o mouse */
+    color: var(--bg-color); /* Muda a cor do texto ao passar o mouse */
+    box-shadow: 0 0 0 0.1rem var(--primary-color); /* Adiciona uma sombra de caixa */
+}
+
+#botao-busca:active {
+    transform: scale(0.98); /* Efeito de clique (diminui o tamanho) */
+}
+
+main {
+    max-width: 80rem; /* Largura máxima do conteúdo principal */
+    margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente */
+    margin-top: 2rem; /* Margem no topo */
+    padding-bottom: 8rem; /* Adiciona espaço na parte inferior para não colar no rodapé */
+}
+
+/* Estilos para a seção de pesquisa */
+#pesquisar {
+    display: flex;
+    justify-content: flex-end; /* Alinha o conteúdo à direita */
+    align-items: center;
+}
+
+/* Estilos para as seções de conteúdo da página */
+.page-section {
+    padding: 1.5rem 0rem;
+    border-bottom: 1px solid #3c4043;
+    margin-bottom: 1rem;
+}
+
+.page-section:last-of-type {
+    border-bottom: none;
+}
+
+article {
+    background: none; /* Sem cor de fundo */
+    border-radius: 0; /* Sem bordas arredondadas */
+    padding: 1.5rem 1rem; /* Espaçamento interno */
+    margin-bottom: 1.25rem; /* Margem inferior */
+    box-shadow: none; /* Sem sombra */
+    transition: background-color 0.3s ease, border-bottom-color 0.3s ease; /* Transição suave */
+    border-bottom: 1px solid var(--bg-color); /* Borda inferior */
+    padding-bottom: 1.5rem; /* Espaçamento interno inferior */
+}
+
+article:hover {
+    transform: scale(1.01); /* Aumenta ligeiramente o tamanho ao passar o mouse */
+    cursor: pointer; /* Muda o cursor para uma mão */
+}
+
+/* Estilo unificado para todos os H2 dentro do main */
+main h2 {
+    margin-top: 0; /* Remove a margem superior */
+    font-weight: 600; /* Peso da fonte */
+    font-size: 1.6rem; /* Tamanho da fonte */
+    border-bottom: none; /* Sem borda inferior */
+    padding-bottom: 0; /* Sem espaçamento interno inferior */
+    margin-bottom: 0.25rem; /* Margem inferior */
+    color: var(--primary-color); /* Cor do texto */
+}
+
+main h3 {
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: var(--primary-color);
+}
+
+main p {
+    margin: 0.5rem 0; /* Margem superior e inferior */
+    line-height: 1.6; /* Altura da linha para melhor legibilidade */
+    font-size: 1rem; /* Tamanho da fonte */
+    margin-bottom: 0.5rem; /* Margem inferior */
+    color: var(--secondary-color); /* Cor do texto */
+}
+
+main p strong {
+    color: var(--tertiary-color); /* Cor do texto em negrito */
+    font-weight: 400; /* Peso da fonte */
+}
+
+article a {
+    color: var(--primary-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado padrão */
+    font-weight: 200; /* Peso da fonte */
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+section a {
+    color: var(--primary-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado padrão */
+    font-weight: 200; /* Peso da fonte */
+}
+
+section a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+/* Estilos para os cards */
+.card {
+    align-items: left;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Classe para destacar seções encontradas na busca */
+.highlight {
+    border: 1px solid var(--primary-color) !important; /* Adiciona uma borda de destaque */
+    border-radius: 8px; /* Arredonda as bordas */
+    box-shadow: 0 0 15px rgba(208, 248, 138, 0.3); /* Adiciona um brilho suave */
+    transition: all 0.3s ease-in-out;
+}
+
+/* Estilos para a lista de habilidades */
+main .page-section ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+main .page-section li {
+    padding: 0.25rem 0;
+    color: var(--secondary-color);
+}
+
+/* Estilos para a seção de contato */
+address {
+    font-style: normal;
+    line-height: 1.6;
+}
+
+address a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.footer {
+    position: relative; /* Posição normal no fluxo do documento */
+    bottom: 0; /* Alinha na parte inferior */
+    left: 0; /* Alinha à esquerda */
+    width: 100%; /* Largura total */
+    color: var(--tertiary-color); /* Cor do texto */
+    background-color: var(--bg-color); /* Cor de fundo */
+    padding: 15px 20px; /* Espaçamento interno */
+    border-top: 1px solid #3c4043; /* Borda superior */
+    font-size: 0.8rem; /* Tamanho da fonte */
+}
+
+.footer-location {
+    color: #9aa0a6; /* Cor do texto */
+    margin-bottom: 10px; /* Margem inferior */
+}
+
+.footer-links {
+    list-style: none; /* Remove os marcadores da lista */
+    display: flex; /* Habilita o layout flexbox */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    gap: 15px; /* Espaçamento entre os links */
+}
+
+.footer-links a {
+    color: var(--secondary-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado */
+    transition: color 0.2s; /* Transição suave para a cor */
+}
+
+.footer-links a:hover {
+    color: var(--primary-color); /* Muda a cor do link ao passar o mouse */
+}
+
+/* Estilos para a seção "Sobre Mim" */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 2rem; /* Espaço entre a imagem e o texto */
+    margin-top: 1rem;
+}
+
+.about-image {
+    margin-left: -1.rem;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Deixa a imagem redonda */
+    object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+    border: 3px solid var(--primary-color);
+}
+
+.about-content p {
+    margin: 0; /* Remove margens do parágrafo para melhor alinhamento */
+    flex: 1; /* Faz o parágrafo ocupar o espaço restante */
+}
+
+@media (max-width: 768px) {
+    header { /* Estilos para telas com largura máxima de 768px */
+        flex-direction: column; /* Organiza os itens do cabeçalho em coluna */
+        padding: 1rem; /* Reduz o espaçamento interno */
+    }
+
+    .header-title { /* Estilos para o h1 no cabeçalho em telas menores */
+        text-align: center; /* Centraliza o texto */
+        margin-bottom: 1rem; /* Adiciona margem inferior */
+    }
+
+    div input { /* Estilos para o input em telas menores */
+        width: 90vw; /* Largura baseada na largura da viewport */
+        font-size: 1.2rem; /* Reduz o tamanho da fonte */
+    }
+
+    main { /* Estilos para o main em telas menores */
+        padding: 0 1rem; /* Adiciona espaçamento lateral */
+    }
+
+    article:hover { /* Estilos para o article em telas menores */
+        transform: none; /* Remove o efeito de escala ao passar o mouse */
+    }
+
+    .about-content {
+        flex-direction: column; /* Coloca a imagem em cima do texto */
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-title { /* Estilos para o h1 em telas com largura máxima de 480px */
+        font-size: 1rem; /* Reduz ainda mais o tamanho da fonte */
+        max-width: 70%; /* Define uma largura máxima */
+        word-wrap: break-word; /* Permite a quebra de palavras longas */
+    }
+
+    #pesquisar div input, /* Estilos para o input e seu placeholder em telas muito pequenas */
+    div input::placeholder {
+        font-size: 1rem; /* Reduz o tamanho da fonte */
+    }
+
+    article h2 { /* Estilos para o h2 do article em telas muito pequenas */
+        font-size: 1.3rem; /* Reduz o tamanho da fonte */
+    }
+
+    #pesquisar div { /* Estilos para a div do cabeçalho em telas muito pequenas */
+        display: flex; /* Habilita flexbox */
+        align-items: center; /* Alinha itens ao centro */
+        justify-content: center; /* Centraliza itens */
+        flex-direction: column; /* Organiza em coluna */
+        gap: 0.5rem; /* Espaçamento entre os itens */
+    }
+
+    .footer { /* Estilos para o rodapé em telas muito pequenas */
+        display: none; /* Oculta o rodapé */
+    }
+
+    button { /* Estilos para o botão em telas muito pequenas */
+        margin-top: 1rem; /* Adiciona margem no topo */
+    }
+}

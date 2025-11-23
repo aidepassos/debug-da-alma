@@ -1,0 +1,98 @@
+[
+{
+    "nome": "Baralho de Rider Waite",
+    "descricao": "Um dos baralhos de tarot mais populares, criado por Arthur Edward Waite e ilustrado por Pamela Colman Smith em 1909.",
+    "ano": 1909,
+    "link": "https://pt.wikipedia.org/wiki/Baralho_de_Rider-Waite"
+},
+{
+    "nome": "Baralho de Thoth",
+    "descricao": "Um baralho de tarot criado por Aleister Crowley e ilustrado por Lady Frieda Harris, conhecido por sua simbologia complexa.",
+    "ano": 1944,
+    "link": "https://pt.wikipedia.org/wiki/Baralho_de_Thoth"
+},
+{
+    "nome": "Tarot de Marselha",
+    "descricao": "Um dos estilos mais antigos de baralhos de tarot, originário da França, conhecido por suas ilustrações tradicionais.",
+    "ano": 1700,
+    "link": "https://pt.wikipedia.org/wiki/Tarot_de_Marselha"
+},
+{
+    "nome": "Tarot de Osho Zen",
+    "descricao": "Um baralho de tarot moderno que combina elementos do zen budismo com a tradição do tarot.",
+    "ano": 1995,
+    "link": "https://pt.wikipedia.org/wiki/Tarot_de_Osho_Zen"
+},
+{
+    "nome": "White Numen: A Sacred Animal Tarot",
+    "descricao": "Um baralho de tarot que utiliza imagens de animais sagrados para transmitir mensagens espirituais.",
+    "ano": 2021,
+    "link": "https://pt.wikipedia.org/wiki/White_Numen:_A_Sacred_Animal_Tarot"
+},
+{
+    "nome": "Tarot dos Anjos",
+    "descricao": "Um baralho de tarot que foca na conexão com os anjos e mensagens espirituais.",
+    "ano": 2000,
+    "link": "https://pt.wikipedia.org/wiki/Tarot_dos_Anjos"
+},
+{
+    "nome": "Tarot Celta",
+    "descricao": "Um baralho de tarot que incorpora símbolos e mitologia celta em suas cartas.",
+    "ano": 1985,
+    "link": "https://pt.wikipedia.org/wiki/Tarot_Celta"
+},
+{
+    "nome": "Tarot dos Animais",
+    "descricao": "Um baralho de tarot que utiliza imagens de animais para transmitir mensagens e significados.",
+    "ano": 2010,
+    "link": "https://pt.wikipedia.org/wiki/Tarot_dos_Animais"
+},
+{
+    "nome": "Tarot Egípcio",
+    "descricao": "Um baralho de tarot que se inspira na mitologia e simbolismo do antigo Egito.",
+    "ano": 1990,
+    "link": "https://pt.wikipedia.org/wiki/Tarot_Eg%C3%ADpcio"
+},
+{
+    "nome": "Tarot de Lenormand",
+    "descricao": "Um baralho de cartas que combina elementos do tarot com o sistema de adivinhação Lenormand.",
+    "ano": 1840,
+    "link": "https://pt.wikipedia.org/wiki/Cartas_de_Lenormand"
+},
+{
+    "nome": "Tarot de Gaia",
+    "descricao": "Um baralho de tarot que celebra a conexão com a Terra e a natureza.",
+    "ano": 2005,
+    "link": "https://pt.wikipedia.org/wiki/Tarot_de_Gaia"
+},
+{
+    "nome": "Tarot de Wild Unknown",
+    "descricao": "Um baralho de tarot contemporâneo conhecido por suas ilustrações minimalistas e simbologia profunda.",
+    "ano": 2012,
+    "link": "https://pt.wikipedia.org/wiki/Wild_Unknown_Tarot"
+},
+{
+    "nome": "Tarot de Hermit Tarot",
+    "descricao": "Um baralho de tarot que explora temas de introspecção e sabedoria interior.",
+    "ano": 2018,
+    "link": "https://pt.wikipedia.org/wiki/Hermit_Tarot"
+},
+{
+    "nome": "Tarot de Shadowscapes",
+    "descricao": "Um baralho de tarot conhecido por suas ilustrações detalhadas e fantásticas, criado por Stephanie Pui-Mun Law.",
+    "ano": 2008,
+    "link": "https://pt.wikipedia.org/wiki/Shadowscapes_Tarot"
+},
+{
+    "nome": "Tarot de Mystic Faerie",
+    "descricao": "Um baralho de tarot que incorpora elementos de fadas e mitologia em suas cartas.",
+    "ano": 2011,
+    "link": "https://pt.wikipedia.org/wiki/Mystic_Faerie_Tarot"
+},
+{
+    "nome": "Tarot de Tarot de la Nuit",
+    "descricao": "Um baralho de tarot que explora temas noturnos e místicos.",
+    "ano": 2016,
+    "link": "https://pt.wikipedia.org/wiki/Tarot_de_la_Nuit"
+}
+]

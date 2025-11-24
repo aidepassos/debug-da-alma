@@ -90,7 +90,7 @@ O GitHub Pages oferece uma maneira fácil e gratuita de hospedar sites estático
 
 ## 🍀 Agradecimentos especiais
     Em primeiro, a Alura é o principal motivo deste projeto existir e atualmente o meio de estudos que estou utilizando para avançar em meus conhecimentos em tecnologia, em especial, a programação. Sou suspeite para falar dessa plataforma de cursos que eu amo, indico, sou matriculade e pretendo continuar.
-    Em segundo e não menos importante, agradeço imensamente ao meu namorado https://github.com/klebertiko que vem me apresentando o mundo da tecnologia, tem me incentivado demais e até brinco com ele dizendo que é meu sensei da tecnologia e quem hoje é de longe a minha maior inspiração de carreira. 
+    Em segundo e não menos importante, agradeço imensamente ao meu namorado 'https://github.com/klebertiko' que vem me apresentando o mundo da tecnologia, tem me incentivado demais e até brinco com ele dizendo que é meu sensei da tecnologia e quem hoje é de longe a minha maior inspiração de carreira. 
 
 ---
  

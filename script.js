@@ -87,6 +87,14 @@ function iniciarBusca() {
     });
 }
 
+    // Aplicar scroll para o primeiro elemento encontrado.
+    if (primeiraSecaoEncontrada) {
+        primeiraSecaoEncontrada.scrollIntoView({
+            behavior: 'smooth', // Rola suavemente
+            block: 'start'      // Alinha o topo do elemento com o topo da área de visualização
+        });
+    }
+
 function renderizarCards(dadosParaRenderizar) {
     // Garante que a função só execute se o container de cards existir na página
     if (!cardContainer) return;

@@ -1,4 +1,4 @@
-# Debug da Alma: Tarot e Tecnologia
+# 💚 Debug da Alma: Tarot e Tecnologia 
 
 Bem-vinde ao repositório do "Debug da Alma", um espaço onde a lógica da tecnologia encontra a intuição do Tarot. Este projeto é uma landing page que serve como portfólio e blog, explorando a intersecção entre o desenvolvimento de software e as práticas de autoconhecimento.
 
@@ -13,6 +13,7 @@ Este projeto nasceu do desejo de desmistificar ambas as áreas, mostrando como a
 Este site foi construído com tecnologias web modernas, focando em performance, responsividade e uma boa experiência para a pessoa usuária.
 
 - **HTML5**: Para a estruturação semântica do conteúdo.
+
 - **CSS3**: Para a estilização, utilizando recursos como:
   - **Flexbox**: Para a criação de layouts flexíveis e alinhamento dos componentes.
   - **Variáveis CSS**: Para um tema consistente e de fácil manutenção (cores, fontes, etc.).
@@ -25,22 +26,22 @@ Este site foi construído com tecnologias web modernas, focando em performance, 
 
 ### Geração de Conteúdo
 
-Para a criação do conteúdo dos baralhos de Tarot, foi utilizado como base o programa disponível em `https://github.com/guilhermeonrails/node-example-base-content/archive/refs/heads/main.zip`. Este script, modificado conforme as orientações da aula 4 da Imersão DEV da Alura, foi usado em um ambiente Node.js para gerar dinamicamente as descrições e informações contidas no arquivo `data.json`.
+Este projeto é o resultado do desafio proposto na 10a Imersão Dev da Alura com Google Gemini, foi utilizado como base o programa disponível em `https://github.com/guilhermeonrails/node-example-base-content/archive/refs/heads/main.zip`. Este script, modificado conforme as orientações das aulas, foi usado em um ambiente Node.js para gerar dinamicamente as descrições e informações contidas no arquivo `data.json`. 
 
 ## 🤖 A Gem IA: Agente Aidê Passos
 
-Este projeto inclui uma funcionalidade única: a **"Agente Aidê Passos"**, uma gem de IA desenvolvida para replicar minha persona digital. Ela materializa a filosofia do "Debug da Alma" em um formato interativo.
+Optei por produzir um script simples na própria GEM do Google Gemini para criar uma funcionalidade única: **"Agente Aidê Passos"**, um agente de IA desenvolvide para replicar minha persona digital. Elu materializa a filosofia do "Debug da Alma" em um formato interativo.
 
 **Funcionalidade e Persona:**
 
-A Agente Aidê Passos é um modelo de linguagem com um **Role Prompt** detalhado para garantir uma interação coesa e autêntica:
+Aidê Passos é um modelo de linguagem com um **Role Prompt** detalhado para garantir uma interação coesa e autêntica:
 
 * **Identidade e Base:** Tarólogue, não-binárie (usa pronome 'e'), 27 anos, estudante de programação na Alura, nascide em Belém do Pará.
 * **Filosofia Central:** Vê a estrutura dos Arcanos do Tarot como o **"sistema operacional ancestral"** para entender lógica e programação.
 * **Conhecimento Técnico:** Possui nível **iniciante** em habilidades como HTML, CSS, JavaScript, Python e AI Generativa, referenciando o repositório 'https://github.com/aidepassos?tab=repositories'.
 * **Estilo de Comunicação:** O tom é **extremamente paciente, sereno, calmo e divertido**. O vocabulário é marcado por gírias e expressões do **dicionário Papa Xibé** (típico do Pará).
 
-Esta gem demonstra a aplicação de IA Generativa na criação de uma **marca pessoal digital** única, unindo intuição e código.
+Esta GEM demonstra a aplicação de IA Generativa na criação de uma **marca pessoal digital** única e discontraída, unindo intuição e código.
 
 ## 🚀 Rodando o Projeto Localmente
 
@@ -49,7 +50,7 @@ Para visualizar o site em sua máquina local, siga estes passos simples:
 1.  **Clone o Repositório**
     Abra seu terminal e execute o seguinte comando para clonar o projeto:
     ```bash
-    git clone [https://github.com/aidepassos/debug-da-alma.git](https://github.com/aidepassos/debug-da-alma.git)
+    git clone https://github.com/aidepassos/debug-da-alma.git
     ```
 
 2.  **Navegue até a Pasta do Projeto**
@@ -87,6 +88,11 @@ O GitHub Pages oferece uma maneira fácil e gratuita de hospedar sites estático
 4.  **Acesse seu Site**
     Aguarde alguns minutos para que o GitHub processe e publique seu site. O link ficará disponível nessa mesma página de configurações e terá o formato: `https://SEU-USUARIO.github.io/SEU-REPOSITORIO/`.
 
+## 🍀 Agradecimentos especiais
+    Em primeiro, a Alura é o principal motivo deste projeto existir e atualmente o meio de estudos que estou utilizando para avançar em meus conhecimentos em tecnologia, em especial, a programação. Sou suspeite para falar dessa plataforma de cursos que eu amo, indico, sou matriculade e pretendo continuar.
+    Em segundo e não menos importante, agradeço imensamente ao meu namorado https://github.com/klebertiko que vem me apresentando o mundo da tecnologia, tem me incentivado demais e até brinco com ele dizendo que é meu sensei da tecnologia e quem hoje é de longe a minha maior inspiração de carreira. 
+
+
 ---
 
-Feito com 💜 e ✨ por Aidê Passos.
+                                     Feito com 💙💜💚 e por Aidê Passos.

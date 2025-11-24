@@ -399,6 +399,10 @@ address a {
         flex-direction: column; /* Coloca a imagem em cima do texto */
         text-align: center;
     }
+
+    .nav-menu {
+        width: 50%; /* Aumenta a largura do menu em telas menores */
+    }
 }
 
 @media (max-width: 480px) {
